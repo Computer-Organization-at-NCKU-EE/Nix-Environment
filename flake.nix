@@ -82,14 +82,13 @@
               python314
               perl valgrind
               cloc
-              riscvGnuToolchain
               verilator
               verible
               svls
               bluespec
               clang-tools
               pre-commit
-            ];
+            ] ++ [ riscvGnuToolchain ];
 
             # export VERILATOR_ROOT="${pkgs.verilator}"
             shellHook = ''
