@@ -76,20 +76,19 @@
         in
         {
           default = pkgs.mkShell {
-            packages = [
-              pkgs.fish pkgs.sudo pkgs.git pkgs.vim pkgs.curl
-              pkgs.wget pkgs.unzip pkgs.cmake pkgs.ccache pkgs.gtkwave pkgs.readline
-              pkgs.python314
-              pkgs.perl pkgs.valgrind pkgs.feh
-              pkgs.sxiv pkgs.fzf pkgs.bat pkgs.fd pkgs.silver-searcher pkgs.cloc
-              pkgs.lazygit pkgs.zellij pkgs.helix
+            packages = with pkgs; [
+              cmake ccache
+              gtkwave
+              python314
+              perl valgrind
+              cloc
               riscvGnuToolchain
-              pkgs.verilator
-              pkgs.verible
-              pkgs.svls
-              pkgs.bsc
-              pkgs.clang-tools
-              pkgs.pre-commit
+              verilator
+              verible
+              svls
+              bluespec
+              clang-tools
+              pre-commit
             ];
 
             # export VERILATOR_ROOT="${pkgs.verilator}"
